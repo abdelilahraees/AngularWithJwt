@@ -4,7 +4,7 @@ import {AdminPageComponent} from "./pages/admin-page/admin-page.component";
 import {PublicPageComponent} from "./pages/public-page/public-page.component";
 import {authenticatedGuard} from "./guards/authenticated.guard";
 import {authRoleGuard} from "./guards/auth-role.guard";
-import {ProductComponent} from "./featurces/Product/product/product.component";
+import {ProductComponent} from "../features/product/product.component";
 
 export const routes: Routes = [
   {
