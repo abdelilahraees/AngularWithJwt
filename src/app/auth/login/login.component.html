@@ -1,0 +1,20 @@
+<div class="container mt-5" (submit)="submit()" >
+  <form [formGroup]="form">
+    <div class="mb-3">
+      <label for="exampleInputEmail1" class="form-label">Email address</label>
+      <input type="email" class="form-control" id="exampleInputEmail1" [formControl]="f().username"
+             aria-describedby="emailHelp">
+
+      <ng-container *ngIf="f().username.touched">
+
+      <div *ngIf="f()?.username?.errors?.['required']" id="emailHelp"  class="form-text text-danger">pppp</div>
+      </ng-container>
+    </div>
+    <div class="mb-3">
+      <label for="exampleInputPassword1" class="form-label">Password</label>
+      <input type="password" class="form-control" id="exampleInputPassword1" [formControl]="f().password">
+    </div>
+
+    <button type="submit" class="btn btn-primary">Submit</button>
+  </form>
+</div>
